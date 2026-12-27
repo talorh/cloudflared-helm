@@ -5,7 +5,7 @@ umbrella chart, a platform repository, or an Argo CD or Flux setup. This file
 lives inside the chart so it travels with any copy.
 
 If you are changing the chart in its own repository
-(<https://github.com/talorh/cloudflared_helm>), follow the root `AGENTS.md`
+(<https://github.com/talorh/cloudflared-helm>), follow the root `AGENTS.md`
 there instead. Humans should read the repository's `README.md`.
 
 ## Secrets come first
@@ -87,7 +87,7 @@ The chart is not published to a Helm repository or OCI registry. Pick one:
 | --- | --- | --- |
 | Point at this repository | Argo CD or Flux, no umbrella chart | Argo CD: `repoURL` this repository, `path: charts/cloudflared`, `targetRevision` a commit SHA. Flux: a `GitRepository` with `ref.commit`, and a `HelmRelease` with `chart.spec.chart: ./charts/cloudflared` |
 | Vendor a copy | The host project owns its manifests, or needs to patch the chart | Copy `charts/cloudflared/` to, for example, `vendor/cloudflared/`. Record the upstream commit SHA (see [Record the integration](#record-the-integration)) |
-| Git submodule | The host project already uses submodules | `git submodule add https://github.com/talorh/cloudflared_helm vendor/cloudflared_helm` and point at `vendor/cloudflared_helm/charts/cloudflared` |
+| Git submodule | The host project already uses submodules | `git submodule add https://github.com/talorh/cloudflared-helm vendor/cloudflared-helm` and point at `vendor/cloudflared-helm/charts/cloudflared` |
 
 Pin to a commit SHA, never a moving branch. Helm cannot install from a Git URL
 directly.

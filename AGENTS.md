@@ -23,7 +23,7 @@ subchart gotchas. It lives inside the chart so it travels with any copy.
 - Never print, paste or commit a real tunnel token or credentials JSON, and
   never ask the user for one. See [Secrets](#secrets).
 - Keep the tunnel model and README conventions in step with the sibling
-  [cloudflared Ansible role](https://github.com/talorh/cloudflared_ansible).
+  [cloudflared Ansible role](https://github.com/talorh/cloudflared-ansible).
 
 ## Repository map
 

@@ -1,6 +1,6 @@
 # cloudflared with Helm
 
-[![CI](https://github.com/talorh/cloudflared_helm/actions/workflows/ci.yml/badge.svg)](https://github.com/talorh/cloudflared_helm/actions/workflows/ci.yml)
+[![CI](https://github.com/talorh/cloudflared-helm/actions/workflows/ci.yml/badge.svg)](https://github.com/talorh/cloudflared-helm/actions/workflows/ci.yml)
 ![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)
 
 Run any number of Cloudflare Tunnels on Kubernetes: self-managed clusters, AKS, EKS, GKE and
